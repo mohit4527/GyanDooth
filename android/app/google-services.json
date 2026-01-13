@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "293409406104",
+    "project_id": "gyandooth",
+    "storage_bucket": "gyandooth.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:293409406104:android:3df872734b8ea24280e4ed",
+        "android_client_info": {
+          "package_name": "com.bhoomitechzone.gyandooth"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAC5RpJYPLTj7gMPNHTNXv3te9HGNme-KI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
